@@ -1,0 +1,2 @@
+Información del producto: Es un [Servicio] para [usuarios] que tienen que [ buscar un consejo sobre medicina] se llama[Asistente de salud] y es una
+[Aplicacion] que [Buscar conocimiento basico de medicina para tratar heridas de cualquier tipo para ayudar  la supervivencia de usuario] a diferencia de [Buscar en planta formas que no están dirigidas a eso temas] nuestro producto [Le guía de como hacer procedimientos para tratar una herida básica]
