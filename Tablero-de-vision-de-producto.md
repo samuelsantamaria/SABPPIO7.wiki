@@ -1,1 +1,1 @@
-Tablero de visión de producto
+Tablero de visión de producto https://drive.google.com/file/d/1_yB2D4IkjPvPbPyQTXC28WTpqJizz59g/view?usp=sharing
