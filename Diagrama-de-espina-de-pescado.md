@@ -1,1 +1,1 @@
-Diagrama de pescado https://drive.google.com/file/d/1aCPf3Vt8wzXD0rODBBdHWmCELQlAPzty/view?usp=sharing
+Diagrama de pescado 
