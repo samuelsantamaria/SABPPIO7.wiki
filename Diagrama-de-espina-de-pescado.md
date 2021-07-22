@@ -1,3 +1,1 @@
 Diagrama de pescado 
-
-
