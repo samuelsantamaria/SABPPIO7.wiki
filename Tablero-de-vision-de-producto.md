@@ -1,1 +1,1 @@
-https://drive.google.com/file/d/1aCPf3Vt8wzXD0rODBBdHWmCELQlAPzty/view?usp=sharingTablero de visión de producto https://drive.google.com/file/d/1_yB2D4IkjPvPbPyQTXC28WTpqJizz59g/view?usp=sharing
+Tablero de visión de producto https://drive.google.com/file/d/1_yB2D4IkjPvPbPyQTXC28WTpqJizz59g/view?usp=sharing
